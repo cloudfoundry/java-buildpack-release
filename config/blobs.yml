@@ -1,8 +1,8 @@
-java-buildpack/java_buildpack-cflinuxfs4-v5.1.4.zip:
-  size: 7499556
-  object_id: c1fedaa8-fe32-430d-7e54-4256bbd1d2f9
-  sha: sha256:3403f2595e18d27d540e40b450e6e32f240bebff2c79045a5a5157c6b69aa18e
-java-buildpack/java_buildpack-cflinuxfs5-v5.1.4.zip:
-  size: 7499568
-  object_id: 9800fd9d-f7aa-4a84-50b4-8aca20d78366
-  sha: sha256:68de4862a63679337ffc914cead353cdc6f7d6250c7a705cfc48686d7ccfa5b4
+java-buildpack/java_buildpack-cflinuxfs4-v5.1.5.zip:
+  size: 7496087
+  object_id: aa3355d4-a4c0-411f-5b49-db6d71e9e304
+  sha: sha256:2231993a558f3badd8e41a3ac470461775aed0c64259d8fab4c41e26ee745f32
+java-buildpack/java_buildpack-cflinuxfs5-v5.1.5.zip:
+  size: 7496092
+  object_id: 8d391076-da0b-4fac-4f0a-8b875bce77dd
+  sha: sha256:6cad62651fd4132eb2b5782e7bf0697cde6b69b35f2870ab8dc7f802f1d66b14
